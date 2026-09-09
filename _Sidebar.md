@@ -1,6 +1,6 @@
 ## Sass
 
-- [A. Installation avec ViteJS](Sass/A_Installation_avec_ViteJS.md)
+- [A. Installation avec ViteJS](Sass/A_Installation_avec_ViteJS)
 - [B. Variables](Sass/B_Variables.md)
 - [C. Règle d'Imbrication - nesting](Sass/C_Règle_d_Imbrication_-_nesting.md)
 - [D. Partials et organisation des fichiers SCSS](Sass/D_Partials_et_organisation_des_fichiers_SCSS.md)
