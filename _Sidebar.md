@@ -28,3 +28,4 @@
 ## Général
 
 - [A. SVG](SVG)
+- [B. Google Fonts](Google-Fonts)
