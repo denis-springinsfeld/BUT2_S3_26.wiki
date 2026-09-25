@@ -24,3 +24,7 @@
 ## CSS Général
 
 - [A. Colors](CSS-Colors)
+
+## Général
+
+- [A. SVG](SVG)
