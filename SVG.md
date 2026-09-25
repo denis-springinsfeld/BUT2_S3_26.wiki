@@ -117,11 +117,11 @@ On définit chaque icône dans un `<symbol>` avec un `id` unique. Le sprite lui-
 > </svg>
 > ```
 
-Si le sprite est dans un **fichier externe** (`sprite.svg`), on préfixe l'`href` avec le chemin du fichier :
+Si le sprite est dans un **fichier externe** (`sprite.svg`), on préfixe l'`href` avec le chemin du fichier - avce Vite utiliser le dossier `public`.
 
 > ```html
 > <svg class="icon">
->   <use href="./src/assets/sprite.svg#icon-star"></use>
+>   <use href="/sprite.svg#icon-star"></use>
 > </svg>
 > ```
 
