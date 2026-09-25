@@ -19,7 +19,7 @@
 ## TailwindCSS
 
 - [A. Installation](TailwindCss-A_Installation)
-- [B. GitHub Pages](TailwindCss-B_GitHub_Pages)
+- [B. GitHub Pages](TailwindCssB_GithubPage)
 
 ## CSS Général
 
