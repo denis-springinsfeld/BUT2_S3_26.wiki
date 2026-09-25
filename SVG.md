@@ -121,7 +121,7 @@ Si le sprite est dans un **fichier externe** (`sprite.svg`), on préfixe l'`href
 
 > ```html
 > <svg class="icon">
->   <use href="/assets/sprite.svg#icon-star"></use>
+>   <use href="./src/assets/sprite.svg#icon-star"></use>
 > </svg>
 > ```
 
